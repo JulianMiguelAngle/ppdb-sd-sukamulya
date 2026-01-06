@@ -1,0 +1,20 @@
+{
+    "name": "devce/ppdb-sd-sukamulya",
+    "description": "Sistem PPDB Online SDN Suka Mulya",
+    "type": "project",
+    "autoload": {
+        "psr-4": {
+            "App\\": "app/"
+        }
+    },
+    "authors": [
+        {
+            "name": "BakauDesign",
+            "email": "hi.bakaudesign@gmail.com"
+        }
+    ],
+    "require": {
+        "firebase/php-jwt": "^7.0",
+        "dompdf/dompdf": "^3.1"
+    }
+}

@@ -1,0 +1,38 @@
+# --- Dependencies ---
+# Mengabaikan semua library yang diinstal melalui Composer
+/vendor/
+composer.phar
+
+# --- Uploaded Files (Sangat Penting) ---
+# Mengabaikan file dokumen dan foto yang diunggah wali murid agar tidak mengotori repo
+# Kita abaikan isinya, tapi tetap simpan foldernya dengan file .gitkeep jika perlu
+/public/uploads/*
+!/public/uploads/.gitkeep
+
+# --- Environment & Configuration ---
+# Mengabaikan file konfigurasi database atau secret key yang bersifat sensitif
+.env
+/app/Config/config.php
+/app/Config/database.local.php
+
+# --- IDE & Editor ---
+# Mengabaikan file konfigurasi editor masing-masing developer
+.vscode/
+.idea/
+*.swp
+*.sublime-project
+*.sublime-workspace
+
+# --- OS Generated Files ---
+# Mengabaikan file sampah dari sistem operasi
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# --- Logs & Temp ---
+# Mengabaikan log error atau file sementara
+*.log
+/temp/
+/storage/logs/*
+!/storage/logs/.gitkeep
