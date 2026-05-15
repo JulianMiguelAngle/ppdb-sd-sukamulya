@@ -60,7 +60,7 @@ require VIEW_PATH . 'header.php';
                 <div class="w-[150px]">Jalur</div>
                 <div class="w-[200px]">Status Berkas</div>
                 <div class="w-[200px]">Aksi Verifikasi</div>
-                <div class="w-[120px] text-center">Detail</div>
+                <!-- <div class="w-[120px] text-center">Detail</div> -->
             </div>
 
             <div class="flex flex-col">
@@ -108,10 +108,10 @@ require VIEW_PATH . 'header.php';
                         </form>
                     </div>
 
-                    <div class="w-[120px] flex items-center justify-center gap-[8px] text-custom-neutral-600 hover:text-primary-500 cursor-pointer">
+                    <!-- <div class="w-[120px] flex items-center justify-center gap-[8px] text-custom-neutral-600 hover:text-primary-500 cursor-pointer">
                         <span>Detail</span>
                         <i class="fa-solid fa-eye text-[14px]"></i>
-                    </div>
+                    </div> -->
                 </div>
                 <?php endforeach; ?>
             </div>

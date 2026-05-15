@@ -41,7 +41,7 @@ require VIEW_PATH . 'header.php';
 
                 Input::render(
                     "Nama Lengkap Calon Siswa/i", 
-                    "nama_lengkap", 
+                    "nama_siswa", 
                     "text", 
                     "Masukkan nama lengkap anak sesuai Akte"
                 ); 
